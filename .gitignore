@@ -1,0 +1,47 @@
+# Local Python environments and generated files
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local application secrets
+.secrets/
+secrets/
+*.secret
+*.secrets
+*.pem
+*.key
+
+# Local PostgreSQL data directories
+**/postgres-data/
+**/postgresql-data/
+**/pgdata/
+# Visual Studio / IntelliJ generated files
+*.suo
+*.user
+*.sln.docstates
+
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# IDE settings
+.idea/
+.vs/
+.vscode/
+
+# Build output
+dist/
+build/
+target/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
