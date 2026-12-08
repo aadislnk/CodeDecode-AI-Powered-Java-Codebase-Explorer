@@ -1,0 +1,31 @@
+
+spring:
+  config:
+    import: optional:file:../.env[.properties]
+
+  application:
+    name: ${SPRING_APPLICATION_NAME:codedecode-backend}
+
+  datasource:
+    url: '${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:${POSTGRES_HOST_PORT:5433}/${POSTGRES_DB:codedecode}}'
+    username: '${SPRING_DATASOURCE_USERNAME:${POSTGRES_USER:codedecode_user}}'
+    password: '${SPRING_DATASOURCE_PASSWORD:${POSTGRES_PASSWORD:}}'
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    open-in-view: false
+
+server:
+  port: ${SERVER_PORT:8080}
+
+app:
+  jwt:
+    secret: ${JWT_SECRET}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000}
+  github:
+    api-base-url: ${GITHUB_API_BASE_URL:https://api.github.com}
+    connect-timeout-ms: ${GITHUB_API_CONNECT_TIMEOUT_MS:5000}
+    request-timeout-ms: ${GITHUB_API_REQUEST_TIMEOUT_MS:10000}
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173}
