@@ -1,0 +1,10 @@
+psycopg[binary,pool]>=3.2,<4
+python-dotenv>=1.0,<2
+pytest>=8.3,<10
+tree-sitter>=0.23,<0.26
+tree-sitter-java>=0.23,<0.26
+sentence-transformers>=3.0,<6
+# Transformers 5 loads the optional Hub kernels native extension during import.
+# Keep the worker on the 4.x API, which avoids that Windows-blocked DLL path.
+transformers>=4.41,<5
+google-genai>=1.0,<2
