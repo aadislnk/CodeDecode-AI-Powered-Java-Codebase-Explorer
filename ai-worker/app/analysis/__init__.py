@@ -1,0 +1,81 @@
+from app.analysis.dependencies import (
+    ClassDependency,
+    DependenciesResult,
+    DependencyExtractor,
+    DependencyType,
+    extract_dependencies,
+)
+from app.analysis.dependency_resolver import (
+    DependencyRecordToResolve,
+    DependencyResolutionMatch,
+    DependencyResolutionSummary,
+    IndexedClassEntry,
+    RepositoryClassIndex,
+    ResolutionStatus,
+    resolve_dependency_target,
+    resolve_repository_dependency_batch,
+)
+from app.analysis.members import (
+    ConstructorMember,
+    FieldMember,
+    MemberExtractor,
+    MembersResult,
+    MethodMember,
+    ParameterInfo,
+    TypeMember,
+    extract_members,
+)
+from app.analysis.package_imports import (
+    ImportDeclaration,
+    PackageAndImportsResult,
+    PackageImportExtractor,
+    extract_package_and_imports,
+)
+from app.analysis.pipeline import (
+    JavaAnalysisPipeline,
+    RepositoryAnalysisResult,
+    detect_unsupported_syntax,
+)
+from app.analysis.type_declarations import (
+    TYPE_DECLARATION_NODE_KINDS,
+    TypeDeclaration,
+    TypeDeclarationExtractor,
+    TypeDeclarationsResult,
+    extract_type_declarations,
+)
+
+__all__ = [
+    "ClassDependency",
+    "ConstructorMember",
+    "DependenciesResult",
+    "DependencyExtractor",
+    "DependencyRecordToResolve",
+    "DependencyResolutionMatch",
+    "DependencyResolutionSummary",
+    "DependencyType",
+    "FieldMember",
+    "ImportDeclaration",
+    "IndexedClassEntry",
+    "JavaAnalysisPipeline",
+    "MemberExtractor",
+    "MembersResult",
+    "MethodMember",
+    "PackageAndImportsResult",
+    "PackageImportExtractor",
+    "ParameterInfo",
+    "RepositoryAnalysisResult",
+    "RepositoryClassIndex",
+    "ResolutionStatus",
+    "TYPE_DECLARATION_NODE_KINDS",
+    "TypeDeclaration",
+    "TypeDeclarationExtractor",
+    "TypeDeclarationsResult",
+    "TypeMember",
+    "detect_unsupported_syntax",
+    "extract_dependencies",
+    "extract_members",
+    "extract_package_and_imports",
+    "extract_type_declarations",
+    "resolve_dependency_target",
+    "resolve_repository_dependency_batch",
+]
